@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\ASP7_BangarRaju\\QRCodeAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86511756-6DCD-4CBC-BCCA-04CD02813B04}|QRCodeAPI\\QRCodeAPI.csproj|f:\\asp7_bangarraju\\qrcodeapi\\qrcodeapi\\controllers\\qrcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86511756-6DCD-4CBC-BCCA-04CD02813B04}|QRCodeAPI\\QRCodeAPI.csproj|solutionrelative:qrcodeapi\\controllers\\qrcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86511756-6DCD-4CBC-BCCA-04CD02813B04}|QRCodeAPI\\QRCodeAPI.csproj|f:\\asp7_bangarraju\\qrcodeapi\\qrcodeapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86511756-6DCD-4CBC-BCCA-04CD02813B04}|QRCodeAPI\\QRCodeAPI.csproj|solutionrelative:qrcodeapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86511756-6DCD-4CBC-BCCA-04CD02813B04}|QRCodeAPI\\QRCodeAPI.csproj|f:\\asp7_bangarraju\\qrcodeapi\\qrcodeapi\\models\\qrcoderequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86511756-6DCD-4CBC-BCCA-04CD02813B04}|QRCodeAPI\\QRCodeAPI.csproj|solutionrelative:qrcodeapi\\models\\qrcoderequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 375,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\ASP7_BangarRaju\\QRCodeAPI\\QRCodeAPI\\Program.cs",
+              "RelativeDocumentMoniker": "QRCodeAPI\\Program.cs",
+              "ToolTip": "F:\\ASP7_BangarRaju\\QRCodeAPI\\QRCodeAPI\\Program.cs",
+              "RelativeToolTip": "QRCodeAPI\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T19:20:11.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QRCodeController.cs",
+              "DocumentMoniker": "F:\\ASP7_BangarRaju\\QRCodeAPI\\QRCodeAPI\\Controllers\\QRCodeController.cs",
+              "RelativeDocumentMoniker": "QRCodeAPI\\Controllers\\QRCodeController.cs",
+              "ToolTip": "F:\\ASP7_BangarRaju\\QRCodeAPI\\QRCodeAPI\\Controllers\\QRCodeController.cs*",
+              "RelativeToolTip": "QRCodeAPI\\Controllers\\QRCodeController.cs*",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwCUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:59:38.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QRCodeRequest.cs",
+              "DocumentMoniker": "F:\\ASP7_BangarRaju\\QRCodeAPI\\QRCodeAPI\\Models\\QRCodeRequest.cs",
+              "RelativeDocumentMoniker": "QRCodeAPI\\Models\\QRCodeRequest.cs",
+              "ToolTip": "F:\\ASP7_BangarRaju\\QRCodeAPI\\QRCodeAPI\\Models\\QRCodeRequest.cs",
+              "RelativeToolTip": "QRCodeAPI\\Models\\QRCodeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:58:15.723Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
